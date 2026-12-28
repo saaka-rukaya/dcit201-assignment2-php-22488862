@@ -126,3 +126,10 @@ An interface defines methods that implementing classes must provide. An abstract
 
 I used ChatGPT to help me understand the assignment requirements,  troubleshoot errors and understand the programming concepts. I tested the programs and used the explanations to improve my understanding of the work.
 
+## Project Structure
+
+- q1-encapsulation: Student academic record management.
+- q2-inheritance: Product inheritance and specialization.
+- q3-polymorphism: Different payment methods.
+- q4-abstraction: CSV and Markdown report generation.
+- README.md: Project documentation and explanations.
