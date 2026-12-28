@@ -133,3 +133,11 @@ I used ChatGPT to help me understand the assignment requirements,  troubleshoot 
 - q3-polymorphism: Different payment methods.
 - q4-abstraction: CSV and Markdown report generation.
 - README.md: Project documentation and explanations.
+## Generated Report Files
+
+Question 4 generates two report files:
+
+- output/student_report.csv
+- output/student_report.md
+
+Both files are saved inside the q4-abstraction folder.
